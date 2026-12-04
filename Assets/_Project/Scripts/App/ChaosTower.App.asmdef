@@ -1,0 +1,20 @@
+{
+    "name": "ChaosTower.App",
+    "rootNamespace": "ChaosTower.App",
+    "references": [
+        "ChaosTower.Core",
+        "ChaosTower.Gameplay",
+        "ChaosTower.UI",
+        "ChaosTower.Platform",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

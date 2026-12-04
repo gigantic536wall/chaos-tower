@@ -1,0 +1,207 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c34d35bf7a7ab6418cf65e687a87870, type: 3}
+  m_Name: Loc_Main
+  m_EditorClassIdentifier: ChaosTower.UI::ChaosTower.UI.Localization.LocalizationTable
+  entries:
+  - key: ui.title
+    ru: "\u0411\u0430\u0448\u043D\u044F \u0445\u0430\u043E\u0441\u0430"
+    en: Chaos Tower
+  - key: ui.play
+    ru: "\u0418\u0433\u0440\u0430\u0442\u044C"
+    en: Play
+  - key: ui.record
+    ru: "\u0420\u0435\u043A\u043E\u0440\u0434"
+    en: Best
+  - key: ui.record.new
+    ru: "\u041D\u043E\u0432\u044B\u0439 \u0440\u0435\u043A\u043E\u0440\u0434!"
+    en: New record!
+  - key: ui.again
+    ru: "\u0415\u0449\u0451 \u0440\u0430\u0437"
+    en: Again
+  - key: ui.menu
+    ru: "\u041C\u0435\u043D\u044E"
+    en: Menu
+  - key: ui.coins.earned
+    ru: "+{0} \u043C\u043E\u043D\u0435\u0442"
+    en: +{0} coins
+  - key: ui.wind.calm
+    ru: "\u0428\u0442\u0438\u043B\u044C"
+    en: Calm
+  - key: ui.wind
+    ru: "\u0432\u0435\u0442\u0435\u0440"
+    en: wind
+  - key: ui.unit.meter
+    ru: "\u043C"
+    en: m
+  - key: ui.decimal
+    ru: ','
+    en: .
+  - key: ui.card.risky
+    ru: "\xD73"
+    en: "\xD73"
+  - key: ui.settings
+    ru: "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438"
+    en: Settings
+  - key: ui.settings.sound
+    ru: "\u0417\u0432\u0443\u043A"
+    en: Sound
+  - key: ui.settings.music
+    ru: "\u041C\u0443\u0437\u044B\u043A\u0430"
+    en: Music
+  - key: ui.settings.language
+    ru: "\u042F\u0437\u044B\u043A"
+    en: Language
+  - key: ui.on
+    ru: "\u0412\u043A\u043B"
+    en: On
+  - key: ui.off
+    ru: "\u0412\u044B\u043A\u043B"
+    en: Off
+  - key: ui.close
+    ru: "\u0417\u0430\u043A\u0440\u044B\u0442\u044C"
+    en: Close
+  - key: ui.pause
+    ru: "\u041F\u0430\u0443\u0437\u0430"
+    en: Paused
+  - key: ui.resume
+    ru: "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
+    en: Resume
+  - key: tutorial.drag
+    ru: "\u0412\u0435\u0434\u0438 \u043F\u0430\u043B\u044C\u0446\u0435\u043C \u2014 \u0444\u0438\u0433\u0443\u0440\u0430 \u043F\u043E\u0435\u0434\u0435\u0442 \u0437\u0430 \u043D\u0438\u043C"
+    en: Drag to move the piece
+  - key: tutorial.release
+    ru: "\u041E\u0442\u043F\u0443\u0441\u0442\u0438 \u2014 \u0444\u0438\u0433\u0443\u0440\u0430 \u0443\u043F\u0430\u0434\u0451\u0442"
+    en: Release to drop it
+  - key: tutorial.cards
+    ru: "\u041D\u0430\u0434\u0451\u0436\u043D\u0430\u044F \u0444\u0438\u0433\u0443\u0440\u0430 \u0438\u043B\u0438 \u0440\u0438\u0441\u043A\u043E\u0432\u0430\u043D\u043D\u0430\u044F \u0437\u0430 \xD73 \u043C\u043E\u043D\u0435\u0442\u044B?"
+    en: "Safe piece or a risky one for \xD73 coins?"
+  - key: tutorial.rotate
+    ru: "\u041A\u043D\u043E\u043F\u043A\u0430 \u0441\u043F\u0440\u0430\u0432\u0430 \u043F\u043E\u0432\u043E\u0440\u0430\u0447\u0438\u0432\u0430\u0435\u0442 \u0444\u0438\u0433\u0443\u0440\u0443"
+    en: The button on the right rotates the piece
+  - key: ui.revive.offer
+    ru: "\u0411\u0430\u0448\u043D\u044F \u0440\u0443\u0445\u043D\u0443\u043B\u0430!"
+    en: The tower fell!
+  - key: ui.revive.button
+    ru: "\u0420\u0435\u043A\u043B\u0430\u043C\u0430: +2 \u0441\u0435\u0440\u0434\u0446\u0430"
+    en: 'Ad: +2 hearts'
+  - key: ui.no.thanks
+    ru: "\u041D\u0435\u0442, \u0441\u043F\u0430\u0441\u0438\u0431\u043E"
+    en: No, thanks
+  - key: ui.leaderboard
+    ru: "\u0420\u0435\u043A\u043E\u0440\u0434\u044B"
+    en: Leaderboard
+  - key: ui.leaderboard.loading
+    ru: "\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0430..."
+    en: Loading...
+  - key: ui.leaderboard.error
+    ru: "\u0422\u0430\u0431\u043B\u0438\u0446\u0430 \u0441\u0435\u0439\u0447\u0430\u0441 \u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u043D\u0430"
+    en: The leaderboard is unavailable
+  - key: ui.leaderboard.login.hint
+    ru: "\u0412\u043E\u0439\u0434\u0438\u0442\u0435, \u0447\u0442\u043E\u0431\u044B \u043F\u043E\u043F\u0430\u0441\u0442\u044C \u0432 \u0442\u0430\u0431\u043B\u0438\u0446\u0443"
+    en: Log in to get into the table
+  - key: ui.login
+    ru: "\u0412\u043E\u0439\u0442\u0438"
+    en: Log in
+  - key: ui.player.anonymous
+    ru: "\u0418\u0433\u0440\u043E\u043A"
+    en: Player
+  - key: ui.ad.double
+    ru: "\u0420\u0435\u043A\u043B\u0430\u043C\u0430: \u0437\u0430\u0431\u0440\u0430\u0442\u044C {0}"
+    en: 'Ad: collect {0}'
+  - key: ui.ad.unavailable
+    ru: "\u0420\u0435\u043A\u043B\u0430\u043C\u0430 \u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u043D\u0430"
+    en: Ad is not available
+  - key: ui.skins
+    ru: "\u0421\u043A\u0438\u043D\u044B"
+    en: Skins
+  - key: ui.skin.selected
+    ru: "\u0412\u044B\u0431\u0440\u0430\u043D"
+    en: Selected
+  - key: ui.skin.select
+    ru: "\u0412\u044B\u0431\u0440\u0430\u0442\u044C"
+    en: Select
+  - key: ui.skin.price
+    ru: "{0} \u043C\u043E\u043D\u0435\u0442"
+    en: '{0} coins'
+  - key: ui.skin.ads
+    ru: "\u0420\u0435\u043A\u043B\u0430\u043C\u0430: {0} / {1}"
+    en: 'Ad: {0} / {1}'
+  - key: ui.coins
+    ru: "\u041C\u043E\u043D\u0435\u0442\u044B: {0}"
+    en: 'Coins: {0}'
+  - key: skin.wood
+    ru: "\u0414\u0435\u0440\u0435\u0432\u043E"
+    en: Wood
+  - key: skin.candy
+    ru: "\u041A\u043E\u043D\u0444\u0435\u0442\u044B"
+    en: Candy
+  - key: skin.stone
+    ru: "\u041A\u0430\u043C\u0435\u043D\u044C"
+    en: Stone
+  - key: skin.neon
+    ru: "\u041D\u0435\u043E\u043D"
+    en: Neon
+  - key: skin.gold
+    ru: "\u0417\u043E\u043B\u043E\u0442\u043E"
+    en: Gold
+  - key: skin.cubes
+    ru: "\u041A\u0443\u0431\u0438\u043A\u0438"
+    en: Blocks
+  - key: sky.yard
+    ru: "\u0414\u0432\u043E\u0440"
+    en: Yard
+  - key: sky.clouds
+    ru: "\u041E\u0431\u043B\u0430\u043A\u0430"
+    en: Clouds
+  - key: sky.stratosphere
+    ru: "\u0421\u0442\u0440\u0430\u0442\u043E\u0441\u0444\u0435\u0440\u0430"
+    en: Stratosphere
+  - key: sky.space
+    ru: "\u041A\u043E\u0441\u043C\u043E\u0441"
+    en: Space
+  - key: piece.cube
+    ru: "\u041A\u0443\u0431"
+    en: Cube
+  - key: piece.brick
+    ru: "\u041A\u0438\u0440\u043F\u0438\u0447"
+    en: Brick
+  - key: piece.plate
+    ru: "\u041F\u043B\u0438\u0442\u0430"
+    en: Slab
+  - key: piece.trapezoid
+    ru: "\u0422\u0440\u0430\u043F\u0435\u0446\u0438\u044F"
+    en: Trapezoid
+  - key: piece.bar
+    ru: "\u0411\u0440\u0443\u0441"
+    en: Block
+  - key: piece.column
+    ru: "\u041A\u043E\u043B\u043E\u043D\u043D\u0430"
+    en: Column
+  - key: piece.triangle
+    ru: "\u0422\u0440\u0435\u0443\u0433\u043E\u043B\u044C\u043D\u0438\u043A"
+    en: Triangle
+  - key: piece.l
+    ru: "\u0413"
+    en: L
+  - key: piece.t
+    ru: "\u0422"
+    en: T
+  - key: piece.z
+    ru: Z
+    en: Z
+  - key: piece.semicircle
+    ru: "\u041F\u043E\u043B\u0443\u043A\u0440\u0443\u0433"
+    en: Half-circle
+  - key: piece.beam
+    ru: "\u0411\u0430\u043B\u043A\u0430"
+    en: Beam

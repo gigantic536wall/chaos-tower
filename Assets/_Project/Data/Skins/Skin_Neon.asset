@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2daa8f3b427b3d443a57e047431c8f79, type: 3}
+  m_Name: Skin_Neon
+  m_EditorClassIdentifier: ChaosTower.Gameplay::ChaosTower.Gameplay.Data.SkinData
+  id: neon
+  nameKey: skin.neon
+  unlock: 1
+  price: 900
+  adViews: 3
+  sprites:
+  - pieceId: cube
+    sprite: {fileID: 21300000, guid: 482fbfe951790b54589af746dc27a4af, type: 3}
+  - pieceId: brick
+    sprite: {fileID: 21300000, guid: 561b9891589b2d74cbdc3bcf85eb84ac, type: 3}
+  - pieceId: plate
+    sprite: {fileID: 21300000, guid: ea7bb4e1e17849047ae7b3cddad8ed78, type: 3}
+  - pieceId: trapezoid
+    sprite: {fileID: 21300000, guid: 47b41bd4eb50488499cff08c250fd9c9, type: 3}
+  - pieceId: bar
+    sprite: {fileID: 21300000, guid: 5fadb0fd86a143f4da495231865430b7, type: 3}
+  - pieceId: column
+    sprite: {fileID: 21300000, guid: 19c55a5a6200f0642bdcbaa95b492973, type: 3}
+  - pieceId: triangle
+    sprite: {fileID: 21300000, guid: 12148692a9d5f21429f357e4326d7c92, type: 3}
+  - pieceId: l
+    sprite: {fileID: 21300000, guid: 8be9828a94dc84548bce196a99e328f6, type: 3}
+  - pieceId: t
+    sprite: {fileID: 21300000, guid: 70a73eaea25d6cf48af5e42e187bb27a, type: 3}
+  - pieceId: z
+    sprite: {fileID: 21300000, guid: f4235e176651cba48a3f78f70c412da3, type: 3}
+  - pieceId: semicircle
+    sprite: {fileID: 21300000, guid: ef2541b60173f6f439871bd6432212d4, type: 3}
+  - pieceId: beam
+    sprite: {fileID: 21300000, guid: feebe3add4db7e846941dbb9620bf279, type: 3}
+  platformSprite: {fileID: 21300000, guid: 9114e1badd3b10245b60605e901e6d42, type: 3}
+  preview: {fileID: 21300000, guid: 482fbfe951790b54589af746dc27a4af, type: 3}

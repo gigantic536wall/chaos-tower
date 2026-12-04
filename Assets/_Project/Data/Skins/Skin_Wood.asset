@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2daa8f3b427b3d443a57e047431c8f79, type: 3}
+  m_Name: Skin_Wood
+  m_EditorClassIdentifier: ChaosTower.Gameplay::ChaosTower.Gameplay.Data.SkinData
+  id: wood
+  nameKey: skin.wood
+  unlock: 0
+  price: 0
+  adViews: 3
+  sprites:
+  - pieceId: cube
+    sprite: {fileID: 21300000, guid: 6d1f3fd3081d7d049bd4b8d2340482b9, type: 3}
+  - pieceId: brick
+    sprite: {fileID: 21300000, guid: 44d4795e482275948966a9979a3b5444, type: 3}
+  - pieceId: plate
+    sprite: {fileID: 21300000, guid: 1f7add69171de69439439faae2b590ee, type: 3}
+  - pieceId: trapezoid
+    sprite: {fileID: 21300000, guid: a021ccb468e9228488d3ca7ce6f13947, type: 3}
+  - pieceId: bar
+    sprite: {fileID: 21300000, guid: 00819c3bc0fc5a9439b2010997c96071, type: 3}
+  - pieceId: column
+    sprite: {fileID: 21300000, guid: 05d5051245c51184990d58e0ce5f9be5, type: 3}
+  - pieceId: triangle
+    sprite: {fileID: 21300000, guid: 5176eb022c76ede4fa99449bd6743ca4, type: 3}
+  - pieceId: l
+    sprite: {fileID: 21300000, guid: 242b34a3edc43ec4693ee4083cfadaf8, type: 3}
+  - pieceId: t
+    sprite: {fileID: 21300000, guid: 584bedb25bbfc014384fb0dc41a77c88, type: 3}
+  - pieceId: z
+    sprite: {fileID: 21300000, guid: 1a97553c68a7f194ab69aacfac848bef, type: 3}
+  - pieceId: semicircle
+    sprite: {fileID: 21300000, guid: c14657ac4afd1914ab80a3ab47e63851, type: 3}
+  - pieceId: beam
+    sprite: {fileID: 21300000, guid: 8b30b9c2bb2abd24881c02fb9a6c269f, type: 3}
+  platformSprite: {fileID: 21300000, guid: 78c02b1bfb78f964daaa5d362fbd7636, type: 3}
+  preview: {fileID: 21300000, guid: 6d1f3fd3081d7d049bd4b8d2340482b9, type: 3}

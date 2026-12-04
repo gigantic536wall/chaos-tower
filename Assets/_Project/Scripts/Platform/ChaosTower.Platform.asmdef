@@ -1,0 +1,16 @@
+{
+    "name": "ChaosTower.Platform",
+    "rootNamespace": "ChaosTower.Platform",
+    "references": [
+        "ChaosTower.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

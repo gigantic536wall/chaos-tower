@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9d28887711c2bd4585c5a6d7095e824, type: 3}
+  m_Name: RunConfig
+  m_EditorClassIdentifier: ChaosTower.Gameplay::ChaosTower.Gameplay.Data.RunConfig
+  hearts: 3
+  dropHeight: 3
+  nextPieceDelay: 0.5
+  nextPieceMaxWait: 2.5
+  safeOnlyMoves: 5
+  chaosZone: 6
+  freezeAfter: 2
+  fallMargin: 1
+  reviveHearts: 2
+  fallSlowMo: 0.4
+  platformWidth: 6
+  aimOverhang: 1

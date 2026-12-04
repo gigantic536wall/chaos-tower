@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b05059b1e9d069746bc4c18490333490, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: ChaosTower.Gameplay::ChaosTower.Gameplay.Data.GameConfig
+  physics: {fileID: 11400000, guid: ee89e883d8b05ff4e897dd537de3fcbd, type: 2}
+  camera: {fileID: 11400000, guid: cc8801b26e86c6f4c8c7d0fc67d67383, type: 2}
+  input: {fileID: 11400000, guid: 4a1b1c2e4b6d7ad458223501e072664e, type: 2}
+  run: {fileID: 11400000, guid: bf2498df64be88142a868868edf4a0c0, type: 2}
+  pieceSet: {fileID: 11400000, guid: 61f5fa9b7e01d10448a83087ed05e80a, type: 2}
+  difficulty: {fileID: 11400000, guid: 1e452a7d74a863c40826c51352718bae, type: 2}
+  economy: {fileID: 11400000, guid: 81ffee8d4db4e194292ca687059d3fe2, type: 2}
+  ads: {fileID: 11400000, guid: 1c21d0dd747db3240ba129f92cc6a43c, type: 2}
+  quality: {fileID: 11400000, guid: 4a3e44ccb738351438e3bcd7283fdbc5, type: 2}
+  fx: {fileID: 11400000, guid: 38e4783c0650c6d4e94ca0bddc467582, type: 2}
+  audio: {fileID: 11400000, guid: d8725608f9226ee4f98456def4933f60, type: 2}
+  sky: {fileID: 11400000, guid: 8623907a9ef189c48a47912b2c0666b4, type: 2}
+  skins:
+  - {fileID: 11400000, guid: 0c2dc1a9e0df9f0428734ecd43b304fc, type: 2}
+  - {fileID: 11400000, guid: 50782d6add5b11149b8649505074dfb3, type: 2}
+  - {fileID: 11400000, guid: 1ee8365608e867d4bb8fc613253500d6, type: 2}
+  - {fileID: 11400000, guid: da79531bb5d2a2947bff5b068370de5b, type: 2}
+  - {fileID: 11400000, guid: 05f58b6d01b5a1542bc410f4631bbf43, type: 2}
+  - {fileID: 11400000, guid: f2ca8d7342addea4e8f8a320590c0d73, type: 2}
+  balanceModel: {fileID: 11400000, guid: 6176fdd36e9650f40abd53ac6ce6e538, type: 2}

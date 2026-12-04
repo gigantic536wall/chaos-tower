@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7bbe232bcbb609a4bab6d87ec1f24cae, type: 3}
+  m_Name: AudioConfig
+  m_EditorClassIdentifier: ChaosTower.Gameplay::ChaosTower.Gameplay.Data.AudioConfig
+  impacts:
+  - {fileID: 8300000, guid: ccfaefd98a7f4044abdde20f93e2c17e, type: 3}
+  - {fileID: 8300000, guid: 14275a8fe5f1a40479322a76ddb3c057, type: 3}
+  - {fileID: 8300000, guid: f92b41046a1f864479cf045d47bb77fb, type: 3}
+  fall: {fileID: 8300000, guid: e0766821cde120a429091dac5d4a8ba8, type: 3}
+  collapse: {fileID: 8300000, guid: 921b8e737993d47498e122a8b247274c, type: 3}
+  record: {fileID: 8300000, guid: aaa3489d3af4a0c4d9d395d7f188606b, type: 3}
+  zone: {fileID: 8300000, guid: dd5b755c0398d2647abcd73b12e0be61, type: 3}
+  coin: {fileID: 8300000, guid: 835f776378dd8754db4c4cbb86b6f81d, type: 3}
+  revive: {fileID: 8300000, guid: 717622d3a8b23ad42b0ecb5e2d173b30, type: 3}
+  button: {fileID: 8300000, guid: bcf14ffcdec6b194db8a779edf028e37, type: 3}
+  music: {fileID: 8300000, guid: 71a38f0262707494687398d4fab2e90f, type: 3}
+  sfxVolume: 0.8
+  musicVolume: 0.35
+  impactMinSpeed: 0.4
+  impactMaxSpeed: 8
+  impactMinVolume: 0.2
+  impactPitch: {x: 1.15, y: 0.85}
+  coinCooldown: 0.25
